@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://books.wecn.org/sitemap.xml
+Sitemap: https://books.wecn.org/sitemap-en.xml
